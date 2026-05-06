@@ -12,6 +12,13 @@ venv/
 *.db
 *.sqlite
 *.sqlite3
+*.db-shm
+*.db-wal
+
+# Image data
+data/images/*
+!data/images/samples/
+!data/images/samples/**
 
 # Streamlit cache
 .streamlit/
