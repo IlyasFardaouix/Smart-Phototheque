@@ -31,6 +31,22 @@ Subfolders are supported and scanned automatically, for example:
 - `data/images/field/`
 - `data/images/campaigns/`
 
+## Add your own dataset
+
+1) Put your images under `data/images/` (any subfolders are fine).
+2) Run the indexer:
+
+```powershell
+python scripts/index_images.py
+```
+
+Optional: point to a different folder:
+
+```powershell
+$env:PHOTOTHEQUE_IMAGES_DIR="D:\\path\\to\\images"
+python scripts/index_images.py
+```
+
 ## Installation
 
 ```powershell
