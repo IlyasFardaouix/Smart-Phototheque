@@ -19,6 +19,12 @@ Place all images here:
 
 `data/images/`
 
+Only small sample images are tracked in the repo under:
+
+`data/images/samples/`
+
+The rest of `data/images/` is ignored to keep the repository lightweight.
+
 Subfolders are supported and scanned automatically, for example:
 
 - `data/images/events/`
